@@ -75,7 +75,8 @@ Multiple aspects must be taken into account for the implementation. Not all are 
 - the datasets are stored on the server (be it in their original form or in a transformed form: parquet, arrow, SQL?)
 - the services are provided only for one version of the dataset. Ideally: the last revision of the main branch of a dataset repository
 - the datasets are updated regularly to try to give access to the "current" version (possibilities: webhooks on git changes, periodic check of the ETags, manual trigger)
-- the services responses are cached
+- the services responses of the static services (statistics, first rows, metadata) are cached
+- the dynamic services (SQL query, random access) can be rate-limited, possibly per user through a token
 - indexes are set up to query the dataset contents 
 - the processes on a dataset will run as jobs in an isolated python environment, with all the required dependencies already installed
 - the jobs resources will be bound (memory, CPU, storage, time)
