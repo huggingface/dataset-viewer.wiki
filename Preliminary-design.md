@@ -81,6 +81,7 @@ Multiple aspects must be taken into account for the implementation. Not all are 
 - the processes on a dataset will run as jobs in an isolated python environment, with all the required dependencies already installed
 - the jobs resources will be bound (memory, CPU, storage, time)
 - the general cost of every dataset (storage, jobs, queries) is evaluated
+- use streaming when possible to speed up the dataset refreshes (see https://huggingface.slack.com/archives/C0311GZ7R6K/p1651592155530169?thread_ts=1651590983.338949&cid=C0311GZ7R6K) or to provide a fallback (if the dataset is too big to be stored on the disk for example)
 
 ### Technologies and infra
 
