@@ -85,6 +85,4 @@ Multiple aspects must be taken into account for the implementation. Not all are 
 
 ### Technologies and infra
 
-To be done (in another document?)
-
-Some notes: https://github.com/huggingface/datasets-preview-backend/issues?q=is%3Aissue+label%3Amove-to-datasets-server
+See https://github.com/huggingface/datasets-server/tree/main/infra
